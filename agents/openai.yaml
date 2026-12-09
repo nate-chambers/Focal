@@ -1,0 +1,4 @@
+interface:
+  display_name: "Focal"
+  short_description: "Design, build and test websites from visual references"
+  default_prompt: "Use $focal to design and build this website, check it in a browser and share any exact image prompts."
